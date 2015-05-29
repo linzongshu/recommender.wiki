@@ -266,16 +266,3 @@
 |Item recommend|recommend|int(10)|0|Not null|
 |Item source|source|int(10)|0|Not null|
 |Useful|useful|tinyint(1)|0|Not null, 0 - unuseful, 1 - useful|
-
-**my_behavior**
-  * Type: MySQL
-  * Description: user behavior to an item
-  * Key: `item,source`
-
-|Description|Name|Type|Default|More|
-|:---------:|:--:|:--:|:-----:|:--:|
-|Unique ID|id|int(10)|0|Primary, auto increment, not null|
-|User|uid|int(10)|0|Not null|
-|Item viewed|item|int(10)|0|Not null|
-|Item reference|reference|int(10)|0|Not null|
-|Item source|source|int(10)|0|Not null|
