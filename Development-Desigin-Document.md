@@ -130,7 +130,7 @@
 
 * Description: item details
 * Data size: 1,000,000~10,000,000
-* Partition: yes
+* Segmentation: vertical (`business`), table if neccessary (`item_id` range)
 * Access business
   * Management list (pagination, search [`title`,`item_id`,`business`], order [`item_id`])
   * Foreign key (`item_id`)
@@ -150,7 +150,7 @@
 
 * Description: item meta data (such as item keywords, title tags, content tags)
 * Data size: 1,000,000~10,000,000
-* Partition: yes
+* Segmentation: vertical (`business`), table if neccessary (`item_id` range)
 * Access business
   * Management list (`item_id`)
 * Table details
@@ -166,7 +166,7 @@
 
 * Description: stores relevancy between users
 * Data size: 10,000,000~100,000,000
-* Partition: yes (vertical partition)
+* Segmentation: vertical (`business`), table if neccessary (`item_id` range)
 * Access business
   * Management list
   * AJAX - get related items
@@ -185,7 +185,7 @@
 
 * Description: stores relevancy between items and tags
 * Data size: 10,000,000~100,000,000
-* Partition: yes (vertical partition)
+* Segmentation: vertical (`business`), table if neccessary (`item_id` range)
 * Access business
   * Management list
   * AJAX - get related items
@@ -212,7 +212,7 @@
 
 * Description: stores users who mark tags to items or other users
 * Data size: 10,000,000~100,000,000
-* Partition: yes (vertical partition)
+* Segmentation: vertical (`business`), table if neccessary (`item_id` range)
 * Access business
   * Analytize
 * Table details
@@ -231,7 +231,7 @@
 
 * Description: stores scores a user show to an item
 * Data size: 10,000,000~100,000,000
-* Partition: yes (vertical partition)
+* Segmentation: vertical (`business`), table if neccessary (`item_id` range)
 * Access business
   * Analytize
 * Table details
@@ -251,7 +251,7 @@
 
 * Description: whether a recommendation is useful
 * Data size: 10,000,000~100,000,000
-* Partition: yes (vertical partition)
+* Segmentation: vertical (`business`), table if neccessary (`item_id` range)
 * Access business
   * Analytize
 * Table details
