@@ -76,7 +76,7 @@
 
 * Description: user details
 * Data size: 1,000,000~10,000,000
-* Partition: yes
+* Segmentation: partition (`uid` range)
 * Access business
   * Management list (pagination, search [`uid`])
   * Foreign key (`uid`)
