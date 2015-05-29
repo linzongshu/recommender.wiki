@@ -93,7 +93,7 @@
 
 * Description: user meta data (such as user tags marked by self, machine script and other users)
 * Data size: 1,000,000~10,000,000
-* Partition: yes
+* Segmentation: partition (`uid` range)
 * Access business
   * Foreign key (`uid`)
 * Table details
@@ -110,7 +110,7 @@
 
 * Description: stores relevancy between users
 * Data size: 10,000,000~100,000,000
-* Partition: yes
+* Segmentation: table (`uid` range)
 * Access business
   * Foreign key (`uid`)
 * Table details
