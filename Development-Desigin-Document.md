@@ -8,7 +8,7 @@
 
 * Description: stores tag details
 * Data size: 100,000~10,000,000,000
-* Partition: table (`id` range)
+* Segmentation: table (`id` range)
 * Access business
   * Management list (pagination, search [`active`, `name`, `category`, `type`, `submitter`], order [`count`, `time_created`])
   * AJAX - search (`name`)
@@ -35,7 +35,7 @@
 
 * Description: tag category
 * Data size: 100~10,000
-* Partition: no
+* Segmentation: no
 * Access business
   * Foreign key (`id`)
 * Table details
@@ -53,7 +53,7 @@
 
 * Description: tag model, stores relevancy between tags
 * Data size: 1000,000~100,000,000,000
-* Partition: yes
+* Segmentation: table (`tid` range), partition if necessary
 * Access business
   * Management list (pagination, search [`tid`, `rtid`, `source`], order [`relevancy`])
   * AJAX - search (`tid`, `rtid`)
