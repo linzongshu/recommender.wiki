@@ -8,7 +8,7 @@
 
 * Description: stores tag details
 * Data size: 100,000~10,000,000,000
-* Partition: yes
+* Partition: table (`id` range)
 * Access business
   * Management list (pagination, search [`active`, `name`, `category`, `type`, `submitter`], order [`count`, `time_created`])
   * AJAX - search (`name`)
