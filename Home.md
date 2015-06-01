@@ -4,4 +4,4 @@ Welcome to the recommender wiki!
 
 # 2 Development Desigin
 
-[Design Document]()
+[Design Document](https://github.com/linzongshu/recommender/wiki/Development-Desigin-Document)
